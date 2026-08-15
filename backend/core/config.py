@@ -20,7 +20,7 @@ class Settings:
     api_prefix: str = "/api/v1"
     docs_url: str = "/api/docs"
     openapi_url: str = "/api/openapi.json"
-    default_database_path: Path = BASE_DIR / "data" / "sportpulse.db"
+    default_database_path: Path = BASE_DIR / "data" / "marketpulse.db"
     database_url: str = os.getenv(
         "DATABASE_URL",
         f"sqlite:///{default_database_path.as_posix()}",

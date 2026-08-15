@@ -56,7 +56,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(
     title=settings.project_name,
-    description="API de veille et revue de presse sportive — SportPulse",
+    description="API de veille financière, boursière et économique — MarketPulse",
     version=settings.project_version,
     docs_url=settings.docs_url,
     openapi_url=settings.openapi_url,
